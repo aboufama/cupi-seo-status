@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-01T14:41:45Z",
-  "generated_at_et": "Dec 1, 2026 · 9:41 AM EST",
+  "generated_at_utc": "2026-12-02T12:55:23Z",
+  "generated_at_et": "Dec 2, 2026 · 7:55 AM EST",
   "timezone": "America/New_York",
   "brief": "The official site is live (HTTP 200) and serving “CUPI Cornell | Cornell Physical Intelligence.” On a search snapshot from Aug 21, 2026 · 12:50 PM EDT — not Google Search Console — cornellphysicalintelligence.com ranks in 12 of 20 tracked queries, averaging position 2.5 where it appears, and is missing from the other 8. The short queries are the problem: Campus Groups take the #1 slot on the names people actually type. The wiki is not in the top results for any tracked query. The public page is a Google login wall, so there is nothing for a crawler to index.",
   "updates": {
-    "website": "Website is up (HTTP 200) and the live title is “CUPI Cornell | Cornell Physical Intelligence.” The latest change 10d ago was: Show the hexapod walking through a Gaussian splat forest. No open pull requests. It is not in the top results for “CUPI”, “CUPI wiki”, “Cornell Physical Intelligence wiki”, “wiki.cornellphysicalintelligence.com”, “cuphysint”, “CUPI Cornell hexapod”, “CUPI Cornell drone”, and “Cornell embodied AI club”.",
-    "wiki": "Wiki is up (HTTP 200) and the live title is “CUPI Wiki | Cornell Physical Intelligence.” The latest change 47d ago was: Let the Website tab say what /apply says above its forms. No open pull requests. It is not in the top results for any tracked query."
+    "website": "Website is up (HTTP 200) and the live title is “CUPI Cornell | Cornell Physical Intelligence.” The latest change 8h ago was: Keep the crowdfunding banner up past November. No open pull requests. It is not in the top results for “CUPI”, “CUPI wiki”, “Cornell Physical Intelligence wiki”, “wiki.cornellphysicalintelligence.com”, “cuphysint”, “CUPI Cornell hexapod”, “CUPI Cornell drone”, and “Cornell embodied AI club”.",
+    "wiki": "Wiki is up (HTTP 200) and the live title is “CUPI Wiki | Cornell Physical Intelligence.” The latest change 48d ago was: Let the Website tab say what /apply says above its forms. No open pull requests. It is not in the top results for any tracked query."
   },
   "ranks": {
     "generated_at": "2026-08-21T12:50:37-04:00",
@@ -358,10 +358,17 @@
       "host": "cornellphysicalintelligence.com",
       "http_status": 200,
       "title": "CUPI Cornell | Cornell Physical Intelligence",
-      "last_modified": "Sat, 21 Nov 2026 01:31:07 GMT",
+      "last_modified": "Wed, 02 Dec 2026 04:54:43 GMT",
       "bytes": 20410,
       "ok": true,
       "commits": [
+        {
+          "sha": "2604af3",
+          "url": "https://github.com/Cornell-Physical-Intelligence/General-Website/commit/2604af3894f483c2a978b11f99838b1db008908d",
+          "message": "Keep the crowdfunding banner up past November",
+          "author": "Andre Boufama",
+          "date": "2026-12-02T04:53:51Z"
+        },
         {
           "sha": "2254bf9",
           "url": "https://github.com/Cornell-Physical-Intelligence/General-Website/commit/2254bf988a5bee8f5ae1609a3cd1bc0ff4d55989",
@@ -396,20 +403,13 @@
           "message": "Add the stair climb and a tracked leg jump to the hexapod clips",
           "author": "Andre Boufama",
           "date": "2026-11-09T21:53:25Z"
-        },
-        {
-          "sha": "a5463be",
-          "url": "https://github.com/Cornell-Physical-Intelligence/General-Website/commit/a5463be9e3e33182ba2df541121a67b136b6b245",
-          "message": "Add Orion Hoch as Hexapod Co-Lead",
-          "author": "Andre Boufama",
-          "date": "2026-11-09T19:17:08Z"
         }
       ],
       "pulls": [],
       "commits_error": null,
       "pulls_error": null,
       "screenshot_ok": true,
-      "last_commit_et": "Nov 20, 2026 · 8:15 PM EST"
+      "last_commit_et": "Dec 1, 2026 · 11:53 PM EST"
     },
     "wiki": {
       "id": "wiki",
